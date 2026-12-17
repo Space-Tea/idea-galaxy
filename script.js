@@ -48,7 +48,7 @@ function openGalaxy(galaxyId) {
     if (!galaxy) return;
 
     const planetList = galaxy.planets
-        .map(planet => `<li>${planet}</li>`)
+        .map(planet => `<li class="planet-card">${planet}</li>`)
         .join("");
 
     mainSection.innerHTML = `

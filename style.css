@@ -63,41 +63,66 @@ main {
 
 /* 4. Galaxy cards */
 
+
+/* 4. Galaxy cards */
+
 #galaxy-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
+    gap: 45px;
+    justify-items: center;
 }
 
 .galaxy-card {
-    padding: 35px;
-    min-height: 160px;
+    width: 230px;
+    aspect-ratio: 1 / 1;
 
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(180, 190, 255, 0.15);
-    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
 
-    transition: transform 0.25s ease,
-                border-color 0.25s ease,
-                background 0.25s ease;
+    padding: 25px;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle at 35% 30%,
+        #8798d8 0%,
+        #46558f 35%,
+        #252e5b 70%,
+        #111832 100%
+    );
+
+    border: 1px solid rgba(180, 195, 255, 0.3);
+
+    box-shadow:
+        inset -15px -15px 35px rgba(0, 0, 0, 0.4),
+        0 0 35px rgba(100, 120, 220, 0.25);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 
     cursor: pointer;
 }
 
 .galaxy-card:hover {
-    transform: translateY(-5px);
-    border-color: #8797ed;
-    background: rgba(120, 130, 220, 0.10);
+    transform: scale(1.08);
+
+    box-shadow:
+        inset -15px -15px 35px rgba(0, 0, 0, 0.4),
+        0 0 55px rgba(120, 145, 255, 0.55);
 }
 
 .galaxy-card h3 {
     font-size: 1.5rem;
     margin-bottom: 8px;
-    color: #dce2ff;
+    color: #ffffff;
 }
 
 .galaxy-card p {
-    color: #a7afd0;
+    color: #d0d7ff;
+    font-size: 0.9rem;
 }
 
 /* 5. Footer */

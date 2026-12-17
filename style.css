@@ -1,0 +1,127 @@
+
+/* =================================
+   IDEA GALAXY - MAIN STYLES
+================================= */
+
+/* 1. Basic settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #080b18;
+    color: #f0f2ff;
+    min-height: 100vh;
+    line-height: 1.6;
+
+    background-image:
+        radial-gradient(circle at 20% 20%, #202449 0%, transparent 35%),
+        radial-gradient(circle at 80% 70%, #171b3d 0%, transparent 40%);
+}
+
+/* 2. Header */
+
+header {
+    text-align: center;
+    padding: 65px 20px 45px;
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+header p {
+    color: #a7afd0;
+    font-size: 1rem;
+    margin-top: 8px;
+    letter-spacing: 2px;
+}
+
+/* 3. Main section */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 25px;
+}
+
+#universe h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+#universe > p {
+    color: #a7afd0;
+    margin-bottom: 35px;
+}
+
+/* 4. Galaxy cards */
+
+#galaxy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.galaxy-card {
+    padding: 35px;
+    min-height: 160px;
+
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(180, 190, 255, 0.15);
+    border-radius: 16px;
+
+    transition: transform 0.25s ease,
+                border-color 0.25s ease,
+                background 0.25s ease;
+
+    cursor: pointer;
+}
+
+.galaxy-card:hover {
+    transform: translateY(-5px);
+    border-color: #8797ed;
+    background: rgba(120, 130, 220, 0.10);
+}
+
+.galaxy-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    color: #dce2ff;
+}
+
+.galaxy-card p {
+    color: #a7afd0;
+}
+
+/* 5. Footer */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #747d9e;
+    font-size: 0.85rem;
+}
+
+/* 6. Mobile layout */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    #galaxy-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .galaxy-card {
+        padding: 25px;
+    }
+}

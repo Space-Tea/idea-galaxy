@@ -12,7 +12,7 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Manrope', sans-serif;
     background-color: #080b18;
     color: #f0f2ff;
     min-height: 100vh;
@@ -213,4 +213,25 @@ footer {
     border-radius: 8px;
 
     cursor: pointer;
+}
+
+/* =================================
+   TYPOGRAPHY
+================================= */
+
+header h1,
+#universe h2,
+#universe h3,
+.galaxy-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+}
+
+header h1 {
+    font-size: 4rem;
+    letter-spacing: 2px;
+}
+
+#universe h2 {
+    font-size: 2.3rem;
 }

@@ -267,3 +267,24 @@ body::before {
     filter: blur(35px);
 }
 
+inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle, rgba(255,255,255,0.8) 1px, transparent 1.5px),
+        radial-gradient(circle, rgba(180,195,255,0.6) 1px, transparent 1.5px),
+        radial-gradient(circle, rgba(255,255,255,0.4) 1px, transparent 1.5px);
+
+    background-size:
+        130px 130px,
+        190px 190px,
+        250px 250px;
+
+    background-position:
+        10px 20px,
+        70px 100px,
+        120px 40px;
+
+    opacity: 0.45;
+}
